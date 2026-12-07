@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khaled Ramadan — Logistics &amp; Operations</title>
+<meta name="description" content="Khaled Ramadan: logistics operations, last-mile delivery, rider onboarding, telesales and customer service. Giza, Egypt.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Khaled Ramadan — Logistics &amp; Operations">
+<meta property="og:description" content="Logistics operations, last-mile delivery, rider onboarding, telesales and customer service. Giza, Egypt.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
+<meta name="twitter:card" content="summary">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<link rel="preload" href="fonts/aime-400.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function () {
+    var lang = 'en';
+    try { var s = localStorage.getItem('khaled.lang'); if (s === 'ar' || s === 'en') lang = s; } catch (e) {}
+    if ((location.hash || '').replace('#', '') === 'ar') lang = 'ar';
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.setAttribute('lang', lang);
+    if (lang === 'ar') document.title = 'خالد رمضان — اللوجستيات والعمليات';
+})();
+</script>
+<style>
+@font-face{font-family:"Aime";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/aime-400.woff2") format("woff2")}
+@font-face{font-family:"Melange Grotesk";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/melange-400.woff2") format("woff2")}
+@font-face{font-family:"Melange Grotesk";font-weight:500;font-style:normal;font-display:swap;src:url("fonts/melange-500.woff2") format("woff2")}
+@font-face{font-family:"Melange Grotesk";font-weight:600;font-style:normal;font-display:swap;src:url("fonts/melange-600.woff2") format("woff2")}
+@font-face{font-family:"Noto Sans Arabic";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/nsar-400.woff2") format("woff2")}
+@font-face{font-family:"Noto Sans Arabic";font-weight:600;font-style:normal;font-display:swap;src:url("fonts/nsar-600.woff2") format("woff2")}
+@font-face{font-family:"Noto Naskh Arabic";font-weight:700;font-style:normal;font-display:swap;src:url("fonts/nnas-700.woff2") format("woff2")}
+
+:root {
+    --ds-page: #fdfcfb;
+    --ds-font-display: "Aime", Georgia, "Times New Roman", serif;
+    --ds-font-body: "Melange Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: var(--ds-font-body); }
+.site { padding: 24px 24px 40px; }
+html[data-lang="en"] .site[data-lang="ar"],
+html[data-lang="ar"] .site[data-lang="en"] { display: none; }
+a { color: inherit; }
+
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: var(--ds-page); }
+
+/* Palette for this page: navy and blue, on a cool white surface. */
+.kh-page {
+    --kh-navy: #0d1f38;
+    --kh-navy-soft: #16304f;
+    --kh-blue: #1f5fbf;
+    --kh-blue-soft: #eef4fd;
+    --kh-blue-line: #d9e5f7;
+    --kh-ink: #12233c;
+    --kh-ink-2: #586a80;
+    --kh-line: #e3e8f1;
+    --kh-white: #ffffff;
+    --kh-on-navy: #c9d7ea;
+
+    --ds-ink: var(--kh-ink);
+    --ds-ink-2: var(--kh-ink-2);
+    --ds-hairline: var(--kh-line);
+    --ds-raised: var(--kh-blue-soft);
+    --ds-teal: var(--kh-blue);
+
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: 100%;
+    max-width: 820px;
+    margin: 0 auto;
+    color: var(--kh-ink);
+}
+
+/* Hero */
+.kh-hero {
+    background: var(--kh-navy);
+    color: var(--kh-white);
+    border-radius: 20px;
+    padding: 24px 22px 24px;
+}
+.kh-hero-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+.kh-mark {
+    display: grid;
+    place-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.07);
+    font-family: var(--ds-font-display);
+    font-size: 18px;
+    letter-spacing: 0.08em;
+    text-indent: 0.08em;
+}
+.kh-switch {
+    display: inline-flex;
+    gap: 2px;
+    padding: 3px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 999px;
+}
+.kh-switch-btn {
+    min-width: 52px;
+    min-height: 40px;
+    padding: 0 12px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--kh-on-navy);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+.kh-switch-btn:hover { color: var(--kh-white); }
+.kh-switch-btn.is-active {
+    background: var(--kh-white);
+    color: var(--kh-navy);
+}
+.kh-switch-btn:focus-visible {
+    outline: 2px solid var(--kh-white);
+    outline-offset: 2px;
+}
+.kh-name {
+    margin: 20px 0 0;
+    font-family: var(--ds-font-display);
+    font-weight: 400;
+    font-size: clamp(31px, 8.4vw, 46px);
+    line-height: 1.06;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+}
+.kh-headline {
+    margin: 12px 0 0;
+    font-size: 15px;
+    line-height: 24px;
+    color: var(--kh-on-navy);
+    text-wrap: pretty;
+}
+.kh-hl { display: block; }
+.kh-hl-sep { display: none; }
+.kh-loc {
+    margin: 16px 0 0;
+    font-size: 13px;
+    line-height: 20px;
+    letter-spacing: 0.04em;
+    color: #93a9c6;
+}
+.kh-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+.kh-action {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 16px;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 999px;
+    color: var(--kh-white);
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+}
+.kh-action:hover { background: rgba(255, 255, 255, 0.1); }
+.kh-action-primary {
+    background: var(--kh-white);
+    border-color: var(--kh-white);
+    color: var(--kh-navy);
+    font-weight: 600;
+}
+.kh-action-primary:hover { background: #eef2f9; }
+
+/* Body */
+.kh-main { display: flex; flex-direction: column; gap: 0; }
+.kh-intro {
+    margin: 0;
+    padding-inline-start: 16px;
+    border-inline-start: 2px solid var(--kh-blue);
+    font-size: 15px;
+    line-height: 26px;
+    max-width: 68ch;
+    text-wrap: pretty;
+}
+
+.kh-section {
+    margin-top: 34px;
+    padding-top: 26px;
+    border-top: 1px solid var(--kh-line);
+}
+.kh-kicker {
+    margin: 0 0 6px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 20px;
+    color: var(--kh-blue);
+}
+.kh-h2 {
+    margin: 0;
+    font-family: var(--ds-font-display);
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+}
+.kh-h2 + .kh-role-title { margin-top: 18px; }
+.kh-h3 {
+    margin: 24px 0 10px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: var(--kh-ink);
+}
+
+/* Experience timeline */
+.kh-roles {
+    list-style: none;
+    margin: 22px 0 0;
+    padding: 0;
+}
+.kh-role {
+    position: relative;
+    margin-inline-start: 4px;
+    padding-inline-start: 22px;
+    padding-bottom: 26px;
+    border-inline-start: 1px solid var(--kh-line);
+}
+.kh-role:last-child { padding-bottom: 0; border-inline-start-color: transparent; }
+.kh-role::before {
+    content: '';
+    position: absolute;
+    top: 6px;
+    inset-inline-start: -5px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--kh-blue);
+    box-shadow: 0 0 0 4px var(--kh-white);
+}
+.kh-role-when {
+    margin: 0 0 4px;
+    font-size: 12.5px;
+    line-height: 18px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: var(--kh-ink-2);
+}
+.kh-role-title {
+    margin: 0;
+    font-size: 16px;
+    line-height: 23px;
+    font-weight: 600;
+    color: var(--kh-ink);
+}
+.kh-role-org {
+    margin: 2px 0 0;
+    font-size: 14px;
+    line-height: 21px;
+    font-weight: 500;
+    color: var(--kh-blue);
+}
+.kh-bullets {
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.kh-bullets li {
+    position: relative;
+    padding-inline-start: 15px;
+    font-size: 14px;
+    line-height: 22px;
+    color: var(--kh-ink-2);
+    text-wrap: pretty;
+}
+.kh-bullets li::before {
+    content: '';
+    position: absolute;
+    top: 9px;
+    inset-inline-start: 2px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #b9c8db;
+}
+
+/* Foundation panel */
+.kh-panel {
+    margin-top: 18px;
+    padding: 20px 18px;
+    border: 1px solid var(--kh-blue-line);
+    border-radius: 16px;
+    background: var(--kh-blue-soft);
+    max-width: 720px;
+}
+.kh-panel-text {
+    margin: 0;
+    font-size: 14px;
+    line-height: 23px;
+    color: var(--kh-ink);
+    text-wrap: pretty;
+}
+.kh-places {
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.kh-places li + li {
+    padding-top: 14px;
+    border-top: 1px solid var(--kh-blue-line);
+}
+.kh-place-name {
+    margin: 0;
+    font-size: 14px;
+    line-height: 21px;
+    font-weight: 600;
+    color: var(--kh-ink);
+}
+.kh-place-detail {
+    margin: 3px 0 0;
+    font-size: 13.5px;
+    line-height: 21px;
+    color: var(--kh-ink-2);
+    text-wrap: pretty;
+}
+
+/* Chips */
+.kh-chips {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0 0;
+    padding: 0;
+}
+.kh-chip {
+    padding: 7px 12px;
+    border: 1px solid var(--kh-line);
+    border-radius: 999px;
+    background: var(--kh-white);
+    font-size: 13.5px;
+    line-height: 20px;
+    color: var(--kh-ink);
+}
+.kh-chip-soft {
+    border-color: transparent;
+    background: var(--kh-blue-soft);
+    color: var(--kh-navy-soft);
+    font-weight: 500;
+}
+
+/* Education */
+.kh-edu-note {
+    margin: 10px 0 0;
+    font-size: 14px;
+    line-height: 23px;
+    color: var(--kh-ink-2);
+    text-wrap: pretty;
+}
+
+/* Languages */
+.kh-langs {
+    display: flex;
+    flex-direction: column;
+    margin: 16px 0 0;
+    max-width: 560px;
+}
+.kh-lang {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 2px 16px;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--kh-line);
+}
+.kh-lang:last-child { border-bottom: 0; }
+.kh-lang dt { font-size: 15px; font-weight: 600; }
+.kh-lang dd { margin: 0; font-size: 14px; color: var(--kh-ink-2); }
+
+.kh-interests {
+    margin: 26px 0 0;
+    font-size: 13px;
+    line-height: 22px;
+    color: var(--kh-ink-2);
+    text-wrap: pretty;
+}
+.kh-interests-label {
+    display: inline-block;
+    margin-inline-end: 6px;
+    font-weight: 600;
+    color: var(--kh-ink);
+}
+
+/* Contact */
+.kh-contact {
+    background: var(--kh-navy);
+    color: var(--kh-white);
+    border-radius: 20px;
+    padding: 24px 22px;
+}
+.kh-contact-title {
+    margin: 0;
+    font-family: var(--ds-font-display);
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+}
+.kh-contact-lead {
+    margin: 6px 0 0;
+    font-size: 13px;
+    line-height: 20px;
+    color: #93a9c6;
+}
+.kh-links {
+    list-style: none;
+    margin: 16px 0 0;
+    padding: 0;
+}
+.kh-link {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 12px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.13);
+    color: var(--kh-white);
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+}
+.kh-link:hover .kh-link-value { text-decoration: underline; text-underline-offset: 3px; }
+.kh-link-label {
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0.02em;
+    color: #8ea6c4;
+}
+.kh-link-value {
+    font-size: 15px;
+    line-height: 23px;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+.kh-updated {
+    margin: 0;
+    font-size: 12.5px;
+    line-height: 20px;
+    color: var(--kh-ink-2);
+}
+
+/* Arabic: its own type, looser leading, no tracking */
+[dir="rtl"] .kh-page {
+    font-family: "Noto Sans Arabic", "Segoe UI", "Geeza Pro", Tahoma, Arial, sans-serif;
+    font-weight: 400;
+    letter-spacing: normal;
+}
+[dir="rtl"] .kh-name,
+[dir="rtl"] .kh-h2,
+[dir="rtl"] .kh-contact-title {
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, serif;
+    font-weight: 700;
+    letter-spacing: normal;
+}
+[dir="rtl"] .kh-mark {
+    font-family: "Noto Naskh Arabic", "Noto Sans Arabic", "Geeza Pro", Tahoma, serif;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: normal;
+    text-indent: 0;
+}
+[dir="rtl"] .kh-name { font-size: clamp(29px, 7.8vw, 42px); line-height: 1.35; }
+[dir="rtl"] .kh-headline { font-size: 15px; line-height: 26px; letter-spacing: normal; }
+[dir="rtl"] .kh-loc { letter-spacing: normal; line-height: 22px; }
+[dir="rtl"] .kh-kicker { letter-spacing: normal; line-height: 22px; }
+[dir="rtl"] .kh-h2 { font-size: 23px; line-height: 1.4; }
+[dir="rtl"] .kh-h3 { line-height: 24px; }
+[dir="rtl"] .kh-intro { font-size: 15px; line-height: 31px; }
+[dir="rtl"] .kh-role-when { letter-spacing: normal; line-height: 22px; }
+[dir="rtl"] .kh-role-title { line-height: 27px; }
+[dir="rtl"] .kh-role-org { line-height: 24px; }
+[dir="rtl"] .kh-bullets li { line-height: 26px; }
+[dir="rtl"] .kh-bullets li::before { top: 11px; }
+[dir="rtl"] .kh-panel-text { line-height: 26px; }
+[dir="rtl"] .kh-place-name { line-height: 25px; }
+[dir="rtl"] .kh-place-detail { line-height: 25px; }
+[dir="rtl"] .kh-chip { line-height: 24px; padding: 8px 13px; }
+[dir="rtl"] .kh-edu-note { line-height: 26px; }
+[dir="rtl"] .kh-lang dt { line-height: 26px; }
+[dir="rtl"] .kh-lang dd { line-height: 25px; }
+[dir="rtl"] .kh-interests { line-height: 26px; }
+[dir="rtl"] .kh-contact-title { font-size: 21px; line-height: 1.4; }
+[dir="rtl"] .kh-contact-lead { line-height: 22px; }
+[dir="rtl"] .kh-link-label { letter-spacing: normal; line-height: 20px; }
+[dir="rtl"] .kh-link-value { line-height: 26px; }
+[dir="rtl"] .kh-updated { line-height: 22px; }
+[dir="rtl"] .kh-action { font-size: 14px; }
+[dir="rtl"] .kh-switch { flex-direction: row-reverse; }
+[dir="rtl"] .kh-switch-btn { font-family: inherit; }
+.kh-switch-btn[lang="ar"] {
+    font-family: "Noto Sans Arabic", "Segoe UI", "Geeza Pro", Tahoma, Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* Wider screens */
+@media (min-width: 768px) {
+    .kh-page { gap: 40px; }
+    .kh-hero { padding: 40px 40px 40px; }
+    .kh-mark { width: 56px; height: 56px; border-radius: 16px; font-size: 20px; }
+    .kh-name { margin-top: 24px; font-size: 46px; }
+    .kh-headline { font-size: 16px; line-height: 26px; }
+    .kh-hl { display: inline; }
+    .kh-hl-sep { display: inline; }
+    .kh-loc { font-size: 14px; }
+    .kh-actions { margin-top: 26px; }
+    .kh-intro { font-size: 16px; line-height: 28px; padding-inline-start: 20px; }
+    .kh-section { margin-top: 46px; padding-top: 34px; }
+    .kh-h2 { font-size: 27px; }
+    .kh-roles { margin-top: 26px; }
+    .kh-role {
+        display: grid;
+        grid-template-columns: 168px minmax(0, 1fr);
+        column-gap: 32px;
+        margin-inline-start: 0;
+        padding-inline-start: 0;
+        border-inline-start: 0;
+        padding-bottom: 32px;
+    }
+    .kh-role::before { display: none; }
+    .kh-role-when { margin: 2px 0 0; font-size: 13px; }
+    .kh-role-body {
+        position: relative;
+        padding-inline-start: 26px;
+        padding-bottom: 0;
+        border-inline-start: 1px solid var(--kh-line);
+    }
+    .kh-role-body::before {
+        content: '';
+        position: absolute;
+        top: 7px;
+        inset-inline-start: -5px;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: var(--kh-blue);
+        box-shadow: 0 0 0 4px var(--kh-white);
+    }
+    .kh-role:last-child .kh-role-body { border-inline-start-color: transparent; }
+    .kh-role:last-child .kh-role-body::before { background: var(--kh-white); box-shadow: inset 0 0 0 2px #b9c8db; }
+    .kh-role-title { font-size: 17px; line-height: 24px; }
+    .kh-panel { padding: 26px 28px; }
+    .kh-panel-text { font-size: 14.5px; line-height: 24px; }
+    .kh-bullets li { font-size: 14.5px; line-height: 23px; }
+    .kh-contact { padding: 34px 40px; }
+    .kh-links { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; }
+    .kh-links li:last-child { grid-column: 1 / -1; }
+    [dir="rtl"] .kh-name { font-size: 42px; line-height: 1.35; }
+    [dir="rtl"] .kh-h2 { font-size: 26px; }
+    [dir="rtl"] .kh-intro { line-height: 32px; }
+    [dir="rtl"] .kh-bullets li { line-height: 27px; }
+    [dir="rtl"] .kh-panel-text { line-height: 27px; }
+    [dir="rtl"] .kh-role-title { line-height: 28px; }
+}
+
+
+/* CV download: small and quiet, next to the hero actions. */
+.kh-action-quiet {
+    min-height: 40px;
+    padding: 0 12px;
+    gap: 6px;
+    border-color: transparent;
+    background: transparent;
+    color: var(--kh-on-navy);
+    font-size: 13px;
+    font-weight: 500;
+}
+.kh-action-quiet:hover { background: rgba(255, 255, 255, 0.08); color: var(--kh-white); }
+.kh-cv-icon { flex: none; opacity: 0.9; }
+</style>
+</head>
+<body>
+<div class="site" data-lang="en" lang="en" dir="ltr">
+<div class="kh-page">
+    <section class="kh-hero">
+        <div class="kh-hero-top">
+            <div class="kh-mark" aria-hidden="true">KR</div>
+            <div class="kh-switch" role="group" aria-label="Language">
+                <button type="button" class="kh-switch-btn is-active" aria-pressed="true" onclick="khSetLang('en')">EN</button>
+                <button type="button" class="kh-switch-btn" aria-pressed="false" lang="ar" onclick="khSetLang('ar')">عربي</button>
+            </div>
+        </div>
+        <h1 class="kh-name">Khaled Ramadan</h1>
+        <p class="kh-headline"><span class="kh-hl">Logistics · Operations</span><span class="kh-hl-sep"> · </span><span class="kh-hl">Customer Service · Telesales</span></p>
+        <p class="kh-loc">Giza, Egypt · <bdi>01225035011</bdi></p>
+        <div class="kh-actions">
+            <a class="kh-action kh-action-primary" href="tel:+201225035011">Call</a>
+            <a class="kh-action" href="https://wa.me/201225035011">WhatsApp</a>
+            <a class="kh-action" href="mailto:2lmsry534kh@gmail.com">Email</a>
+            <a class="kh-action kh-action-quiet" href="khaled-ramadan-cv.pdf" download="Khaled-Ramadan-CV.pdf"><svg class="kh-cv-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="m7.5 10 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>Download CV</a>
+        </div>
+    </section>
+
+    <main class="kh-main">
+        <p class="kh-intro">I work across logistics operations, last-mile delivery, rider onboarding, telesales and customer service. Day to day I coordinate operations, monitor On-Time Delivery (OTD), track KPIs and SLA performance, manage rider operations and handle customer inquiries. I have recruited and onboarded riders, worked inbound and outbound calls, and hit operational, recruitment and sales targets. I communicate well and work well under pressure and in a team.</p>
+
+        <section class="kh-section" aria-label="Experience">
+            <p class="kh-kicker">Oct 2024 – present</p>
+            <h2 class="kh-h2">Experience</h2>
+            <ol class="kh-roles">
+                <li class="kh-role">
+                    <p class="kh-role-when">June 2026 – Present</p>
+                    <div class="kh-role-body">
+                        <h3 class="kh-role-title">Senior Logistics Associate</h3>
+                        <p class="kh-role-org"><bdi>Noon Minutes</bdi></p>
+                        <ul class="kh-bullets"><li>Managing daily dark store logistics operations.</li><li>Monitoring inventory availability and order fulfillment.</li><li>Monitoring On-Time Delivery (OTD) performance and making sure orders are fulfilled within the required timeframes.</li><li>Tracking KPIs and ensuring SLA performance.</li><li>Coordinating with warehouse and delivery teams to keep operations smooth and on time.</li></ul>
+                    </div>
+                </li><li class="kh-role">
+                    <p class="kh-role-when">Feb 2026 – May 2026</p>
+                    <div class="kh-role-body">
+                        <h3 class="kh-role-title">Operations Support (Captain Rider)</h3>
+                        <p class="kh-role-org"><bdi>Talabat</bdi></p>
+                        <ul class="kh-bullets"><li>Managed daily last-mile delivery operations.</li><li>Coordinated closely with dispatch and operations teams.</li><li>Maintained On-Time Delivery (OTD) targets.</li><li>Resolved real-time operational issues and improved service quality.</li></ul>
+                    </div>
+                </li><li class="kh-role">
+                    <p class="kh-role-when">Apr 2025 – Jan 2026</p>
+                    <div class="kh-role-body">
+                        <h3 class="kh-role-title">Logistics Coordinator</h3>
+                        <p class="kh-role-org"><bdi>Breakfast</bdi></p>
+                        <ul class="kh-bullets"><li>Coordinated daily last-mile delivery operations.</li><li>Assigned and monitored riders to maximize efficiency.</li><li>Tracked delivery performance and prepared operational reports.</li><li>Supported SLA compliance and worked with cross-functional teams.</li></ul>
+                    </div>
+                </li><li class="kh-role">
+                    <p class="kh-role-when">Oct 2024 – Mar 2025</p>
+                    <div class="kh-role-body">
+                        <h3 class="kh-role-title">Rider Onboarding &amp; Telesales Specialist</h3>
+                        <p class="kh-role-org"><bdi>Talabat Partner</bdi></p>
+                        <ul class="kh-bullets"><li>Recruited and onboarded new riders, managing verification and collection of required documentation.</li><li>Tracked and followed up with prospective candidates through the hiring process.</li><li>Handled inbound and outbound calls to resolve inquiries, handle customer support and promote services.</li><li>Met recruitment and sales targets and contributed to overall team performance.</li></ul>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section class="kh-section" aria-label="Where it started">
+            <p class="kh-kicker">Mubarak-Kohl, mechatronics</p>
+            <h2 class="kh-h2">Where it started</h2>
+            <div class="kh-panel">
+                <p class="kh-panel-text">I started with machines. Three years on a Mubarak-Kohl secondary technical programme in mechatronics, with company placements, taught me to service, diagnose and repair, and to keep a fleet and its equipment running. It is the same work I do now in a different form: find the real cause, fix it, and keep the operation moving.</p>
+                <ul class="kh-places">
+                    <li>
+                        <p class="kh-place-name">Mercedes-Benz, 9th Street, Sakanat El Maadi</p>
+                        <p class="kh-place-detail">Servicing and fault diagnosis using diagnostic equipment and hands-on experience, replacing and repairing damaged parts, rebuilding engines and gearboxes.</p>
+                    </li><li>
+                        <p class="kh-place-name">Toyota, Katameya</p>
+                        <p class="kh-place-detail">Servicing and replacing damaged parts, including the Coaster, and both diesel and petrol vehicles.</p>
+                    </li><li>
+                        <p class="kh-place-name">Fine for Papyrus Papers, Fourth Industrial Zone, 6th of October City</p>
+                        <p class="kh-place-detail">Part-responsible for the company fleet, car maintenance and the forklifts.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="kh-section" aria-label="Skills">
+            <p class="kh-kicker">Logistics, operations and customer work</p>
+            <h2 class="kh-h2">Skills</h2>
+            <ul class="kh-chips"><li class="kh-chip">Logistics Operations</li><li class="kh-chip">Last-Mile Delivery</li><li class="kh-chip">On-Time Delivery (OTD)</li><li class="kh-chip">Order Fulfillment</li><li class="kh-chip">Rider Management</li><li class="kh-chip">Rider Onboarding</li><li class="kh-chip">Telesales</li><li class="kh-chip">Customer Service</li><li class="kh-chip">KPI &amp; SLA Monitoring</li><li class="kh-chip">Problem Solving</li><li class="kh-chip">Team Coordination</li><li class="kh-chip">Employee Onboarding</li></ul>
+            <h3 class="kh-h3">Tools</h3>
+            <ul class="kh-chips"><li class="kh-chip kh-chip-soft">Microsoft Excel</li><li class="kh-chip kh-chip-soft">Microsoft Word</li><li class="kh-chip kh-chip-soft">Google Sheets</li><li class="kh-chip kh-chip-soft">Data Entry</li><li class="kh-chip kh-chip-soft">Reporting &amp; Data Management</li></ul>
+        </section>
+
+        <section class="kh-section" aria-label="Education">
+            <p class="kh-kicker">In progress</p>
+            <h2 class="kh-h2">Education</h2>
+            <h3 class="kh-role-title">Bachelor's Degree in Information Systems</h3>
+            <p class="kh-role-org">Higher Institute for Specialized Studies, Giza</p>
+            <p class="kh-edu-note">Third-year student, expected graduation 2028. My studies include logistics.</p>
+        </section>
+
+        <section class="kh-section" aria-label="Languages">
+            <p class="kh-kicker">Arabic and English</p>
+            <h2 class="kh-h2">Languages</h2>
+            <dl class="kh-langs">
+                <div class="kh-lang"><dt>Arabic</dt><dd>Native</dd></div><div class="kh-lang"><dt>English</dt><dd>Professional working proficiency</dd></div>
+            </dl>
+        </section>
+
+        <p class="kh-interests"><span class="kh-interests-label">Interests</span> Logistics &amp; Supply Chain · Business Operations · Technology &amp; Information Systems · Professional Development</p>
+    </main>
+
+    <footer class="kh-contact" aria-label="Contact">
+        <h2 class="kh-contact-title">Contact</h2>
+        <p class="kh-contact-lead">Giza, Egypt</p>
+        <ul class="kh-links">
+            <li><a class="kh-link" href="tel:+201225035011">
+                <span class="kh-link-label">Phone</span>
+                <span class="kh-link-value"><bdi>01225035011</bdi></span>
+            </a></li>
+            <li><a class="kh-link" href="mailto:2lmsry534kh@gmail.com">
+                <span class="kh-link-label">Email</span>
+                <span class="kh-link-value"><bdi>2lmsry534kh@gmail.com</bdi></span>
+            </a></li>
+            <li><a class="kh-link" href="https://www.linkedin.com/in/khal-ed-khaled-ramadan-03b0132aa">
+                <span class="kh-link-label">LinkedIn</span>
+                <span class="kh-link-value"><bdi>linkedin.com/in/khal-ed-khaled-ramadan-03b0132aa</bdi></span>
+            </a></li>
+        </ul>
+    </footer>
+
+    <p class="kh-updated">Updated December 2026.</p>
+</div>
+</div>
+<div class="site" data-lang="ar" lang="ar" dir="rtl">
+<div class="kh-page">
+    <section class="kh-hero">
+        <div class="kh-hero-top">
+            <div class="kh-mark" aria-hidden="true">خ</div>
+            <div class="kh-switch" role="group" aria-label="اللغة">
+                <button type="button" class="kh-switch-btn" aria-pressed="false" onclick="khSetLang('en')">EN</button>
+                <button type="button" class="kh-switch-btn is-active" aria-pressed="true" lang="ar" onclick="khSetLang('ar')">عربي</button>
+            </div>
+        </div>
+        <h1 class="kh-name">خالد رمضان</h1>
+        <p class="kh-headline"><span class="kh-hl">اللوجستيات · العمليات</span><span class="kh-hl-sep"> · </span><span class="kh-hl">خدمة العملاء · التلي سيلز</span></p>
+        <p class="kh-loc">الجيزة، مصر · <bdi>01225035011</bdi></p>
+        <div class="kh-actions">
+            <a class="kh-action kh-action-primary" href="tel:+201225035011">اتصال</a>
+            <a class="kh-action" href="https://wa.me/201225035011">واتساب</a>
+            <a class="kh-action" href="mailto:2lmsry534kh@gmail.com">بريد</a>
+            <a class="kh-action kh-action-quiet" href="khaled-ramadan-cv.pdf" download="Khaled-Ramadan-CV.pdf"><svg class="kh-cv-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="m7.5 10 4.5 4.5 4.5-4.5"/><path d="M5 20h14"/></svg>تحميل السي في</a>
+        </div>
+    </section>
+
+    <main class="kh-main">
+        <p class="kh-intro">أعمل في عمليات اللوجستيات والتوصيل للميل الأخير وتأهيل الرايدرز والتلي سيلز وخدمة العملاء. في عملي اليومي أنسّق العمليات، وأتابع الالتزام بوقت التسليم (OTD)، وأراقب مؤشرات الأداء واتفاقيات مستوى الخدمة، وأدير عمليات الرايدرز وأتعامل مع استفسارات العملاء. عملت في التوظيف والتأهيل، وفي المكالمات الواردة والصادرة، وحققت أهداف التشغيل والتوظيف والمبيعات. أتواصل بشكل جيد، وأعمل بكفاءة تحت الضغط وضمن فريق.</p>
+
+        <section class="kh-section" aria-label="الخبرة">
+            <p class="kh-kicker">أكتوبر 2024 – حتى الآن</p>
+            <h2 class="kh-h2">الخبرة</h2>
+            <ol class="kh-roles">
+                <li class="kh-role">
+                    <p class="kh-role-when">يونيو 2026 – حتى الآن</p>
+                    <div class="kh-role-body">
+                        <h3 class="kh-role-title">أخصائي لوجستيات أول</h3>
+                        <p class="kh-role-org"><bdi>Noon Minutes</bdi></p>
+                        <ul class="kh-bullets"><li>إدارة عمليات الدارك ستور اللوجستية اليومية.</li><li>متابعة توافر المخزون وتنفيذ الطلبات.</li><li>متابعة أداء الالتزام بوقت التسليم (OTD) والتأكد من تنفيذ الطلبات في الأوقات المطلوبة.</li><li>متابعة مؤشرات الأداء وضمان أداء اتفاقيات مستوى الخدمة (SLA).</li><li>التنسيق مع فرق المخزن والتوصيل لضمان سلاسة العمليات والتزامها بالمواعيد.</li></ul>
+                    </div>
+                </li><li class="kh-role">
+                    <p class="kh-role-when">فبراير 2026 – مايو 2026</p>
+                    <div class="kh-role-body">
+                        <h3 class="kh-role-title">دعم العمليات (كابتن رايدر)</h3>
+                        <p class="kh-role-org"><bdi>Talabat</bdi></p>
+                        <ul class="kh-bullets"><li>إدارة عمليات التوصيل للميل الأخير اليومية.</li><li>التنسيق المستمر مع فرق التوزيع والعمليات.</li><li>الحفاظ على أهداف الالتزام بوقت التسليم (OTD).</li><li>حل المشكلات التشغيلية فور حدوثها وتحسين جودة الخدمة.</li></ul>
+                    </div>
+                </li><li class="kh-role">
+                    <p class="kh-role-when">أبريل 2025 – يناير 2026</p>
+                    <div class="kh-role-body">
+                        <h3 class="kh-role-title">منسق لوجستيات</h3>
+                        <p class="kh-role-org"><bdi>Breakfast</bdi></p>
+                        <ul class="kh-bullets"><li>تنسيق عمليات التوصيل للميل الأخير اليومية.</li><li>توزيع الرايدرز ومتابعتهم لتحقيق أعلى كفاءة.</li><li>متابعة أداء التوصيل وإعداد التقارير التشغيلية.</li><li>دعم الالتزام باتفاقيات مستوى الخدمة والعمل مع فرق متعددة التخصصات.</li></ul>
+                    </div>
+                </li><li class="kh-role">
+                    <p class="kh-role-when">أكتوبر 2024 – مارس 2025</p>
+                    <div class="kh-role-body">
+                        <h3 class="kh-role-title">أخصائي تأهيل الرايدرز والتلي سيلز</h3>
+                        <p class="kh-role-org"><bdi>Talabat Partner</bdi></p>
+                        <ul class="kh-bullets"><li>توظيف وتأهيل رايدرز جدد، مع إدارة التحقق وجمع المستندات المطلوبة.</li><li>متابعة المرشحين المحتملين خطوة بخطوة خلال عملية التوظيف.</li><li>التعامل مع المكالمات الواردة والصادرة لحل الاستفسارات ودعم العملاء والترويج للخدمات.</li><li>تحقيق أهداف التوظيف والمبيعات والمساهمة في أداء الفريق بشكل عام.</li></ul>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section class="kh-section" aria-label="من أين بدأت">
+            <p class="kh-kicker">مبارك كول، ميكاترونيكس</p>
+            <h2 class="kh-h2">من أين بدأت</h2>
+            <div class="kh-panel">
+                <p class="kh-panel-text">بدأت مع الماكينات. ثلاث سنوات في برنامج مبارك كول الثانوي الفني، تخصص ميكاترونيكس، مع تدريب داخل شركات، علّمتني الصيانة والتشخيص والإصلاح، والحفاظ على أسطول ومعداته في حالة تشغيل. وهو نفس العمل الذي أقوم به اليوم بشكل مختلف: أعرف السبب الحقيقي، وأصلحه، وأحافظ على استمرار التشغيل.</p>
+                <ul class="kh-places">
+                    <li>
+                        <p class="kh-place-name">Mercedes-Benz، شارع 9، سكانات المعادي</p>
+                        <p class="kh-place-detail">الصيانة وتشخيص الأعطال باستخدام أجهزة التشخيص والخبرة العملية، وتغيير الأجزاء التالفة وإصلاحها، وإعادة بناء المحركات وعلب السرعة.</p>
+                    </li><li>
+                        <p class="kh-place-name">Toyota، القطامية</p>
+                        <p class="kh-place-detail">الصيانة وتغيير الأجزاء التالفة، بما في ذلك الكوستر، وسيارات الديزل والبنزين.</p>
+                    </li><li>
+                        <p class="kh-place-name">Fine for Papyrus Papers، المنطقة الصناعية الرابعة، مدينة السادس من أكتوبر</p>
+                        <p class="kh-place-detail">مسؤول جزئيًا عن أسطول الشركة وصيانة السيارات والرافعات الشوكية.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="kh-section" aria-label="المهارات">
+            <p class="kh-kicker">اللوجستيات والعمليات وخدمة العملاء</p>
+            <h2 class="kh-h2">المهارات</h2>
+            <ul class="kh-chips"><li class="kh-chip">عمليات اللوجستيات</li><li class="kh-chip">التوصيل للميل الأخير</li><li class="kh-chip">الالتزام بوقت التسليم (OTD)</li><li class="kh-chip">تنفيذ الطلبات</li><li class="kh-chip">إدارة الرايدرز</li><li class="kh-chip">تأهيل الرايدرز</li><li class="kh-chip">التلي سيلز</li><li class="kh-chip">خدمة العملاء</li><li class="kh-chip">متابعة مؤشرات الأداء واتفاقيات الخدمة</li><li class="kh-chip">حل المشكلات</li><li class="kh-chip">تنسيق الفريق</li><li class="kh-chip">تأهيل الموظفين</li></ul>
+            <h3 class="kh-h3">الأدوات</h3>
+            <ul class="kh-chips"><li class="kh-chip kh-chip-soft">Microsoft Excel</li><li class="kh-chip kh-chip-soft">Microsoft Word</li><li class="kh-chip kh-chip-soft">Google Sheets</li><li class="kh-chip kh-chip-soft">إدخال البيانات</li><li class="kh-chip kh-chip-soft">التقارير وإدارة البيانات</li></ul>
+        </section>
+
+        <section class="kh-section" aria-label="التعليم">
+            <p class="kh-kicker">قيد الدراسة</p>
+            <h2 class="kh-h2">التعليم</h2>
+            <h3 class="kh-role-title">بكالوريوس نظم المعلومات</h3>
+            <p class="kh-role-org">المعهد العالي للدراسات النوعية، الجيزة</p>
+            <p class="kh-edu-note">طالب في السنة الثالثة، والتخرج المتوقع 2028. تشمل دراستي اللوجستيات.</p>
+        </section>
+
+        <section class="kh-section" aria-label="اللغات">
+            <p class="kh-kicker">العربية والإنجليزية</p>
+            <h2 class="kh-h2">اللغات</h2>
+            <dl class="kh-langs">
+                <div class="kh-lang"><dt>العربية</dt><dd>اللغة الأم</dd></div><div class="kh-lang"><dt>الإنجليزية</dt><dd>مستوى احترافي في العمل</dd></div>
+            </dl>
+        </section>
+
+        <p class="kh-interests"><span class="kh-interests-label">اهتماماتي</span> اللوجستيات وسلاسل الإمداد، عمليات الأعمال، التكنولوجيا ونظم المعلومات، التطوير المهني</p>
+    </main>
+
+    <footer class="kh-contact" aria-label="تواصل">
+        <h2 class="kh-contact-title">تواصل</h2>
+        <p class="kh-contact-lead">الجيزة، مصر</p>
+        <ul class="kh-links">
+            <li><a class="kh-link" href="tel:+201225035011">
+                <span class="kh-link-label">الهاتف</span>
+                <span class="kh-link-value"><bdi>01225035011</bdi></span>
+            </a></li>
+            <li><a class="kh-link" href="mailto:2lmsry534kh@gmail.com">
+                <span class="kh-link-label">البريد الإلكتروني</span>
+                <span class="kh-link-value"><bdi>2lmsry534kh@gmail.com</bdi></span>
+            </a></li>
+            <li><a class="kh-link" href="https://www.linkedin.com/in/khal-ed-khaled-ramadan-03b0132aa">
+                <span class="kh-link-label">LinkedIn</span>
+                <span class="kh-link-value"><bdi>linkedin.com/in/khal-ed-khaled-ramadan-03b0132aa</bdi></span>
+            </a></li>
+        </ul>
+    </footer>
+
+    <p class="kh-updated">آخر تحديث: ديسمبر 2026.</p>
+</div>
+</div>
+<script>
+function khSetLang(lang) {
+    if (lang !== 'ar' && lang !== 'en') return;
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.setAttribute('lang', lang);
+    document.title = lang === 'ar' ? 'خالد رمضان — اللوجستيات والعمليات' : 'Khaled Ramadan — Logistics & Operations';
+    try { localStorage.setItem('khaled.lang', lang); } catch (e) {}
+}
+</script>
+</body>
+</html>
